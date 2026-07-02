@@ -1,0 +1,98 @@
+// The four LUMIÈRE extraits. Order matters — the scent-spin section morphs
+// through them in this sequence, and accent colors sync site-wide.
+export const SCENTS = [
+  {
+    id: 'noir',
+    name: 'Noir',
+    number: '01',
+    tagline: 'Amber & Oud',
+    accent: '#C9A227',
+    accentSoft: '#E8C877',
+    liquid: '#4A2A0C',
+    glow: '#A9721F',
+    labelInk: '#F0DCA8',
+    labelBg: '#0D0A06',
+    notes: ['Saffron', 'Smoked Oud', 'Amber', 'Vanilla Noir'],
+    description:
+      'Light swallowed whole. Saffron strikes first, then oud smoulders beneath a long amber dusk.',
+    image: 'media/bottle-noir.webp',
+  },
+  {
+    id: 'blanc',
+    name: 'Blanc',
+    number: '02',
+    tagline: 'White Florals',
+    accent: '#D8D2C4',
+    accentSoft: '#F1EDE2',
+    liquid: '#EDE5D2',
+    glow: '#B9B29F',
+    labelInk: '#2A2A28',
+    labelBg: '#EFEAE0',
+    notes: ['Jasmine Sambac', 'Orange Blossom', 'Tuberose', 'White Musk'],
+    description:
+      'Light at its purest hour. Jasmine gathered before dawn, held in a veil of cool musk.',
+    image: 'media/bottle-blanc.webp',
+  },
+  {
+    id: 'rouge',
+    name: 'Rouge',
+    number: '03',
+    tagline: 'Spiced Rose',
+    accent: '#B02A37',
+    accentSoft: '#E06A75',
+    liquid: '#7E1626',
+    glow: '#B03040',
+    labelInk: '#F2D9B8',
+    labelBg: '#2A0B10',
+    notes: ['Rose de Mai', 'Pink Pepper', 'Clove', 'Red Amber'],
+    description:
+      'Light at the point of ignition. A hundred petals crushed against warm spice and ember.',
+    image: 'media/bottle-rouge.webp',
+  },
+  {
+    id: 'azur',
+    name: 'Azur',
+    number: '04',
+    tagline: 'Marine Citrus',
+    accent: '#4E7DB5',
+    accentSoft: '#8FB4DD',
+    liquid: '#1B4270',
+    glow: '#3A6EA8',
+    labelInk: '#D7E4F2',
+    labelBg: '#0A1626',
+    notes: ['Bergamote', 'Sea Salt', 'Neroli', 'Ambergris'],
+    description:
+      'Light refracted through deep water. Citrus cut with salt air over a cold mineral floor.',
+    image: 'media/bottle-azur.webp',
+  },
+]
+
+export const NOTE_TIERS = [
+  {
+    id: 'top',
+    label: 'Notes de tête',
+    title: 'The first light',
+    copy: 'The opening flare — bright, volatile, gone in minutes yet impossible to forget.',
+    notes: ['Bergamote', 'Saffron', 'Pink Pepper', 'Neroli'],
+    image: 'media/jasmine.png',
+    accent: '#D8D2C4',
+  },
+  {
+    id: 'heart',
+    label: 'Notes de cœur',
+    title: 'The burning heart',
+    copy: 'The body of the perfume — florals and spice unfolding over hours, the signature itself.',
+    notes: ['Rose de Mai', 'Jasmine Sambac', 'Tuberose', 'Clove'],
+    image: 'media/petals.png',
+    accent: '#B02A37',
+  },
+  {
+    id: 'base',
+    label: 'Notes de fond',
+    title: 'The long shadow',
+    copy: 'What remains on skin at midnight — resins, woods and amber that outlast the day.',
+    notes: ['Smoked Oud', 'Amber', 'Ambergris', 'White Musk'],
+    image: 'media/gold.webp',
+    accent: '#C9A227',
+  },
+]
